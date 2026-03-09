@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="DapperTutorial/DapperTutorial.csproj" />
+  <Project Path="UserDB/UserDB.sqlproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
