@@ -6,7 +6,7 @@ using System.Text;
 
 namespace DataAccess.Data
 {
-    public class UserData
+    public class UserData : IUserData
     {
         private readonly ISqlDataAccess _db;
         public UserData(ISqlDataAccess db)
