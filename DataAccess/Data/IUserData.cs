@@ -8,6 +8,6 @@ namespace DataAccess.Data
         Task<UserModel?> GetUser(int id);
         Task<IEnumerable<UserModel>> GetUsers();
         Task InsertUser(UserModel user);
-        Task UpdateUser(UserModel user);
+        Task UpdateUser(int id, UserModel user);
     }
 }

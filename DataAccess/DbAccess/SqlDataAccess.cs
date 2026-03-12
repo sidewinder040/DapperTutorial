@@ -1,8 +1,6 @@
 ﻿using Microsoft.Extensions.Configuration;
 using Microsoft.Data.SqlClient;
-using Microsoft.Data;
 using Dapper;
-using Microsoft.Data.SqlTypes;
 using System.Data;
 
 
